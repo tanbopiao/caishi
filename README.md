@@ -1,0 +1,78 @@
+# 采诗 caishi —— 小红书公开笔记采集 MCP server
+
+> 铭文：**古有采诗之官，王者所以观风俗，知得失**。出自《汉书·艺文志》。
+> 古有采诗之官观民间风俗，今有采诗算子读公开笔记。
+
+一个纯标准库、单文件、零第三方依赖的 MCP server：按关键词搜索小红书公开笔记、
+读取笔记详情与评论，供智能体做内容研究、舆情观察与选题参考。
+
+## 功能
+
+三个工具：
+
+- `search_notes`：按关键词搜索公开笔记（标题 / 作者 / 点赞 / 链接）；
+- `get_note_content`：获取笔记详情（标题 / 正文 / 标签 / 作者 / 点赞）；
+- `get_note_comments`：获取笔记评论（可能为空，视页面数据而定）。
+
+实现方式：直接请求页面并解析内嵌初始数据（`window.__INITIAL_STATE__`），
+纯标准库 `html.parser` 与正则完成解析，不依赖无头浏览器。
+
+## 用法
+
+```bash
+# 通过环境变量提供 cookie（推荐）
+REDNOTE_COOKIE='a=1; b=2' python3 caishi.py
+
+# 或通过 600 权限的 cookie 文件
+python3 caishi.py --cookie-file /path/to/cookies.txt
+```
+
+### MCP 客户端配置示例
+
+```json
+{
+  "mcpServers": {
+    "caishi": {
+      "command": "python3",
+      "args": ["/path/to/caishi.py"],
+      "env": { "REDNOTE_COOKIE": "你的浏览器 cookie" }
+    }
+  }
+}
+```
+
+## 与上游的取舍
+
+上游 [iFurySt/RedNote-MCP](https://github.com/iFurySt/RedNote-MCP)（MIT）为 TypeScript 约 1027 行，
+依赖 Playwright 无头浏览器渲染页面后按 DOM 选择器抓取。本算子的取舍：
+
+| 维度 | 上游 | 本算子 |
+| --- | --- | --- |
+| 规模 | TypeScript 约 1027 行 | 单文件约 230 行 |
+| 依赖 | Playwright（含浏览器内核） | 零依赖，纯标准库 |
+| 抓取方式 | 无头浏览器渲染 + DOM 选择器 | 直接解析页面内嵌初始数据 |
+| cookie 存储 | 明文写 cookies.json（issue #36） | 环境变量或 600 权限文件 |
+| 登录 | 扫码登录工具 | 砍掉；cookie 由用户自备 |
+| 工具 | 搜索 / 详情 / 评论 / 登录 | 保留核心三工具 |
+
+修复上游 issue [#36](https://github.com/iFurySt/RedNote-MCP/issues/36)：
+cookie 不再明文落盘，从环境变量 `REDNOTE_COOKIE` 或 600 权限文件读取。
+
+## 边界（如实声明）
+
+- 小红书为 JS 重度站点，本算子依赖页面内嵌初始数据，**平台改版即可能失效**；
+- 未配置有效 cookie 时搜索会命中登录墙，只能拿到部分公开内容；
+- 评论数据视页面返回而定，可能为空；
+- 本算子仅采集公开内容，遵守目标站点条款，不做登录态批量抓取；
+- 请合理控制请求频率，尊重目标站点。
+
+## 致谢与理念
+
+- 上游项目：[iFurySt/RedNote-MCP](https://github.com/iFurySt/RedNote-MCP)（MIT License），感谢其开源探索；
+- 本算子为**独立重写、无代码血缘**：未复制上游任何代码，仅借鉴其公开文档中的功能语义与已知问题；
+- 复刻哲学：轻量化——单文件、零依赖、纯标准库，把一个功能做对、做小、可审计；
+- 铭文出处：《汉书·艺文志》。
+
+## License
+
+MIT © tanbopiao
