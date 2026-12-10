@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "caishi-mcp"
+version = "0.1.0"
+description = "caishi 采诗 — Xiaohongshu (RedNote) public note search/content/comments MCP server. Pure stdlib, single file, no headless browser."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["mcp", "mcp-server", "agent", "cli", "stdlib", "single-file"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/caishi"
+Repository = "https://github.com/tanbopiao/caishi"
+"Bug Tracker" = "https://github.com/tanbopiao/caishi/issues"
+
+[project.scripts]
+caishi-mcp = "caishi:main"
+
+[tool.setuptools]
+py-modules = ["caishi"]

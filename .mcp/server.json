@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/caishi",
+  "description": "Xiaohongshu (RedNote) public note search, content and comments MCP server. Parses embedded initial state, no headless browser. Pure stdlib, single file, zero dependencies.",
+  "title": "caishi 采诗",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/caishi",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "caishi-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/caishi",
+    "source": "github"
+  }
+}
