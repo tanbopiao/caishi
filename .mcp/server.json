@@ -3,13 +3,13 @@
   "name": "io.github.tanbopiao/caishi",
   "description": "Xiaohongshu (RedNote) public note search/content/comments MCP server. Pure stdlib, no browser.",
   "title": "caishi 采诗",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/caishi",
   "packages": [
     {
       "registryType": "pypi",
       "identifier": "caishi-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       }
