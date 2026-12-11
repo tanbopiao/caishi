@@ -77,3 +77,9 @@ cookie 不再明文落盘，从环境变量 `REDNOTE_COOKIE` 或 600 权限文�
 ## License
 
 MIT © tanbopiao
+
+
+## Contact / 联系
+
+- Email: [195162494@qq.com](mailto:195162494@qq.com)
+- Website / 官网: [huodouai.com](https://www.huodouai.com)
