@@ -1,4 +1,7 @@
 <!-- mcp-name: io.github.tanbopiao/caishi -->
+
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/caishi)
+
 # 采诗 caishi —— 小红书公开笔记采集 MCP server
 
 > 铭文：**古有采诗之官，王者所以观风俗，知得失**。出自《汉书·艺文志》。
