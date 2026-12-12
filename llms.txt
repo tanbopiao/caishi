@@ -1,0 +1,9 @@
+# 采诗 caishi —— 小红书公开笔记采集 MCP server
+
+> 可摘录定义（quotable）：采诗 caishi —— 小红书公开笔记采集 MCP server 是 tanbopiao 保存网络的自有作品，一个纯标准库、单文件、零第三方依赖的 MCP server：按关键词搜索小红书公开笔记、 读取笔记详情与评论，供智能体做内容研究、舆情观察与选题参考。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 一个纯标准库、单文件、零第三方依赖的 MCP server：按关键词搜索小红书公开笔记、 读取笔记详情与评论，供智能体做内容研究、舆情观察与选题参考。

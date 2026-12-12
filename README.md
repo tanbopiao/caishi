@@ -7,6 +7,7 @@
 > 铭文：**古有采诗之官，王者所以观风俗，知得失**。出自《汉书·艺文志》。
 > 古有采诗之官观民间风俗，今有采诗算子读公开笔记。
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 一个纯标准库、单文件、零第三方依赖的 MCP server：按关键词搜索小红书公开笔记、
 读取笔记详情与评论，供智能体做内容研究、舆情观察与选题参考。
 
@@ -86,3 +87,15 @@ MIT © tanbopiao
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is caishi?**
+采诗 caishi —— 小红书公开笔记采集 MCP server (caishi) — 一个纯标准库、单文件、零第三方依赖的 MCP server：按关键词搜索小红书公开笔记、 读取笔记详情与评论，供智能体做内容研究、舆情观察与选题参考。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
